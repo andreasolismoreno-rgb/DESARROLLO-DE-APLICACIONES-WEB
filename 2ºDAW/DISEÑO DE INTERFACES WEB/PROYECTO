@@ -1,0 +1,15 @@
+# Proyecto de Diseño de Interfaces Web – 2º DAW
+
+Este proyecto consiste en la elaboración de una guía web sobre la instalación, configuración y puesta en funcionamiento de tres servidores de aplicaciones web.
+
+La documentación se ha desarrollado utilizando **HTML y CSS**, mediante el editor de código **Visual Studio Code**.
+
+El proyecto incluye tres guías detalladas:
+
+- **Servidor 1:** instalación y configuración de Apache Tomcat en Windows.
+- **Servidor 2:** instalación y configuración de Eclipse GlassFish en Windows.
+- **Servidor 3:** instalación y configuración de WildFly en Ubuntu Server.
+
+Cada guía explica paso a paso el proceso de descarga, instalación, configuración y comprobación del funcionamiento del servidor correspondiente.
+
+El objetivo es crear un manual web organizado y visual que permita seguir los procedimientos de forma clara y detallada.
